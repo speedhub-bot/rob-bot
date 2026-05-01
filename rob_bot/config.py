@@ -1,6 +1,10 @@
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 USERS_DIR = DATA_DIR / "users"
@@ -11,10 +15,10 @@ LOGS_DIR = DATA_DIR / "logs"
 for d in (DATA_DIR, USERS_DIR, COOKIES_DIR, RESULTS_DIR, LOGS_DIR):
     d.mkdir(parents=True, exist_ok=True)
 
-API_ID = int(os.getenv("API_ID", "0"))
-API_HASH = os.getenv("API_HASH", "")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "")
-ADMINS = [int(x) for x in os.getenv("ADMINS", "").split(",") if x.strip()]
+API_ID = int(os.getenv("API_ID", "31206680"))
+API_HASH = os.getenv("API_HASH", "39d0b0430309434e7ab02ab1742dd170")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8246274336:AAE6h0oMGhOWcw_ARxURVu9gHqRSg7snIEE")
+ADMINS = [int(x) for x in os.getenv("ADMINS", "5944410248").split(",") if x.strip()]
 
 CRYPTOBOT_API_KEY = os.getenv("CRYPTOBOT_API_KEY", "")
 DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", "")

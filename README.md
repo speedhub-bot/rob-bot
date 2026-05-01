@@ -54,36 +54,48 @@ A powerful Telegram bot for Roblox cookie management, built with [Pyrogram](http
 
 ### Prerequisites
 - Python 3.10+
-- Telegram Bot Token (from [@BotFather](https://t.me/BotFather))
-- Telegram API ID & Hash (from [my.telegram.org](https://my.telegram.org))
+- Linux server (Ubuntu/Debian recommended)
 
-### Installation
+### Installation (Linux Server)
 
 ```bash
 # Clone the repository
 git clone https://github.com/speedhub-bot/rob-bot.git
 cd rob-bot
 
-# Install dependencies
+# Quick deploy (installs Python, venv, dependencies)
+bash deploy.sh
+
+# Or manual install
 pip install -r requirements.txt
 
-# Configure environment
-cp .env.example .env
-# Edit .env with your credentials
-
 # Run the bot
+source venv/bin/activate
 python main.py
+```
+
+### Run as systemd service (recommended for servers)
+
+```bash
+# Copy service file and enable
+sudo cp robbot.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now robbot
+
+# Check status / logs
+sudo systemctl status robbot
+sudo journalctl -u robbot -f
 ```
 
 ### Configuration
 
-Edit `.env` file:
+Credentials are pre-configured with defaults in `config.py`. Override via `.env` if needed:
 
 ```env
-API_ID=your_api_id
-API_HASH=your_api_hash
-BOT_TOKEN=your_bot_token
-ADMINS=your_telegram_id
+API_ID=31206680
+API_HASH=39d0b0430309434e7ab02ab1742dd170
+BOT_TOKEN=8246274336:AAE6h0oMGhOWcw_ARxURVu9gHqRSg7snIEE
+ADMINS=5944410248
 
 # Optional
 CRYPTOBOT_API_KEY=your_cryptobot_key
