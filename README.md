@@ -94,7 +94,7 @@ Credentials are pre-configured with defaults in `config.py`. Override via `.env`
 ```env
 API_ID=31206680
 API_HASH=39d0b0430309434e7ab02ab1742dd170
-BOT_TOKEN=8246274336:AAE6h0oMGhOWcw_ARxURVu9gHqRSg7snIEE
+BOT_TOKEN=8482556356:AAFYFKTA_FFFpAaz2tRsgKtalbOrwptPkVY
 ADMINS=5944410248
 
 # Optional

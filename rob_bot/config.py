@@ -17,7 +17,7 @@ for d in (DATA_DIR, USERS_DIR, COOKIES_DIR, RESULTS_DIR, LOGS_DIR):
 
 API_ID = int(os.getenv("API_ID", "31206680"))
 API_HASH = os.getenv("API_HASH", "39d0b0430309434e7ab02ab1742dd170")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8246274336:AAE6h0oMGhOWcw_ARxURVu9gHqRSg7snIEE")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8482556356:AAFYFKTA_FFFpAaz2tRsgKtalbOrwptPkVY")
 ADMINS = [int(x) for x in os.getenv("ADMINS", "5944410248").split(",") if x.strip()]
 
 CRYPTOBOT_API_KEY = os.getenv("CRYPTOBOT_API_KEY", "")
